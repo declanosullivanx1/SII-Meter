@@ -1,0 +1,6 @@
+{
+  "user_profiles": [
+    {"name": "classroom", "description": "Teaching room", "noise_features": ["Student chatter", "Projector fan"],
+     "setup_guidance": ["Mic at back-row listener position"], "min_snr_db": 5.0, "wind_lf_margin_db": 25.0, "spike_db": 10.0, "stability_std_db": 5.0}
+  ]
+}
